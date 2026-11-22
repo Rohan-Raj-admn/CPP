@@ -124,7 +124,7 @@ static void menu_module1(void) {
 static void menu_module2(void) {
     int choice = 0;
     char tail_number[12];
-    float hours_buffer = 0.0f;
+    float *hours_buffer = 0;
 
     do {
         printf("\n--------------------------------------------------------------------------------\n");
@@ -208,7 +208,7 @@ static void menu_module3(void) {
                 break;
             case 2:
                 printf("\nEnter Tail Number: ");
-                scanf("%s", tail_buffer);
+                scanf("%s", tail_number);
                 display_mentos_hsty(tail_number);
                 break;
             case 3:

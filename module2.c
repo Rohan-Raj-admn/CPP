@@ -38,7 +38,7 @@ void clcult_struct_ft(Aircraft *ac) {
 
 // 2. Log a Flight & Recalculate Aircraft Fatigue In-Place
 
-void log_flight(const char *tail_num, double *fhours) {
+void log_flight(const char *tail_num, float *fhours) {
     if (tail_num == NULL || fhours == NULL || *fhours <= 0.0) {
         printf("\n[ERROR] Invalid tail number or flight duration.\n");
         return;
